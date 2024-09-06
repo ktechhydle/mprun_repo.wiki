@@ -21,3 +21,13 @@ It will prompt you for a password, just simply enter your computers password.
 `xattr -cr MPRUN.app`
 
 4. Restart MPRUN by double clicking it, and this should solve your problem!
+
+If this doesn’t solve your problem, there is a last minute solution explained by [this user](https://discussions.apple.com/thread/253714860?sortBy=rank) on an Apple forum: 
+
+> When an application gets downloaded from any source other than those that Apple seems suited, the application gets an extended attribute "com.apple.Quarantine". This triggers the message: "<application> is damaged and can't be opened. You should move it to the Bin."
+
+Remove the attribute and you can launch the application.
+
+To do this, open a console in your applications folder (like the steps above) and type:
+
+`xattr -c MPRUN.app`
