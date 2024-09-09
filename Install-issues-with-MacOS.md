@@ -7,7 +7,23 @@ While dragging the `MPRUN` file to `Applications` in the installer, you may have
 This error is due to Codesigning and developer related issues. When you create a app with Mac, you have to get a developer signature/team ID. This costs up to $99 a month, and can make creating free apps challenging.
 
 ## Solution
-[Simplified Technology](https://youtu.be/DgEA6qu4kYc?si=kt-435wL52OuO61f&t=8) on Youtube has a great video explaining how to fix this (plus it's 1 minute and 19 seconds long), but to simplify:
+There is a solution explained flawlessly by [this user](https://discussions.apple.com/thread/253714860?sortBy=rank) on an Apple forum: 
+
+> When an application gets downloaded from any source other than those that Apple seems suited, the application gets an extended attribute "com.apple.Quarantine". This triggers the message: "<application> is damaged and can't be opened. You should move it to the Bin."
+
+Remove the attribute and you can launch the application.
+
+To do this, open terminal and type:
+
+`cd /Applications`
+
+Then, type:
+
+`xattr -c MPRUN.app`
+
+_This should solve your issue, simply just double click to reopen MPRUN._
+
+If none of this works, [Simplified Technology](https://youtu.be/DgEA6qu4kYc?si=kt-435wL52OuO61f&t=8) on Youtube has a great video explaining how to fix this (plus it's 1 minute and 19 seconds long). To simplify:
 
 1. Open a new terminal window in your _Applications_ directory by right clicking the directory and clicking _New Terminal Tab_.
 2. In terminal type this command:
@@ -21,13 +37,3 @@ It will prompt you for a password, just simply enter your computers password.
 `xattr -cr MPRUN.app`
 
 4. Restart MPRUN by double clicking it, and this should solve your problem!
-
-If this doesn’t solve your problem, there is a last minute solution explained by [this user](https://discussions.apple.com/thread/253714860?sortBy=rank) on an Apple forum: 
-
-> When an application gets downloaded from any source other than those that Apple seems suited, the application gets an extended attribute "com.apple.Quarantine". This triggers the message: "<application> is damaged and can't be opened. You should move it to the Bin."
-
-Remove the attribute and you can launch the application.
-
-To do this, open a console in your applications folder (like the steps above) and type:
-
-`xattr -c MPRUN.app`
