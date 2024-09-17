@@ -1,8 +1,8 @@
 # Install Issue Troubleshooting
 We have sections for different platforms, please choose the corresponding one with your system:
 
-## <kbd>[MacOS↗️](https://github.com/ktechhydle/mprun_repo/wiki/Install-Issue-Troubleshooting/#macos)</kbd>
-## <kbd>[Windows↗️]()</kbd>
+- <kbd>[MacOS↗️](https://github.com/ktechhydle/mprun_repo/wiki/Install-Issue-Troubleshooting/#macos)</kbd>
+- <kbd>[Windows↗️]()</kbd>
 
 It's also a good idea to google this issue, as it may not be on our end.
 
