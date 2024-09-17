@@ -47,3 +47,12 @@ It will prompt you for a password, just simply enter your computers password.
 
 # Windows
 While double clicking the setup file (.exe) to run it, you may have noticed this error (or something similar):
+
+<img width="580" alt="windowsdefender" src="https://github.com/user-attachments/assets/b50bd6f2-d41d-46e5-88a4-97dbea6e2a02">
+
+## Solution
+Click the "More Info" button, and a button saying "Run Anyway" should pop up:
+
+![fd3e1cb2-b375-41a7-99ed-499528c883ac](https://github.com/user-attachments/assets/2a1019da-6428-4fa4-a23f-1381918052bd)
+
+Click the "Run Anyway" button, and the installer shall work as normal.
