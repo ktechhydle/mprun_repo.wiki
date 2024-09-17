@@ -1,1 +1,1 @@
-This is a place for people to solve issues, learn, or get FAQs (Frequently Asked Questions)
+This is a place for people to solve issues, learn, or get FAQs (Frequently Asked Questions) related to MPRUN. You can also add more pages and documentation to this wiki
