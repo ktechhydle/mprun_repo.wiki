@@ -4,7 +4,7 @@ While dragging the `MPRUN` file to `Applications` in the installer, you may have
 
 ***"MPRUN" is damaged and needs to be moved to trash***
 
-This error is due to Codesigning and developer related issues. When you create a app with Mac, you have to get a developer signature/team ID. This costs up to $99 a month, and can make creating free apps challenging.
+This error is due to Codesigning and developer related issues. When you create a app with Mac, you have to get a developer signature/team ID to sign the app.
 
 ## Solution
 There is a solution explained flawlessly by [this user](https://discussions.apple.com/thread/253714860?sortBy=rank) on an Apple forum: 
