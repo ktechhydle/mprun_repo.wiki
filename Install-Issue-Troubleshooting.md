@@ -9,7 +9,7 @@ It's also a good idea to google this issue, as it may not be on our end.
 # MacOS
 While dragging the `MPRUN` file to `Applications` in the installer, you may have noticed this error (or something similar):
 
-***"MPRUN" is damaged and needs to be moved to trash***
+<img width="372" alt="g9K5K" src="https://github.com/user-attachments/assets/d48a3afd-923b-44ed-90fb-f1661f07f37e">
 
 This error is due to Codesigning and developer related issues. When you create a app with Mac, you have to get a developer signature/team ID to sign the app.
 
@@ -44,3 +44,6 @@ It will prompt you for a password, just simply enter your computers password.
 `xattr -cr MPRUN.app`
 
 4. Restart MPRUN by double clicking it, and this should solve your problem!
+
+# Windows
+While double clicking the setup file (.exe) to run it, you may have noticed this error (or something similar):
