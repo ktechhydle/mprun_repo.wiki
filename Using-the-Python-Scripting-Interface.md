@@ -11,9 +11,9 @@ All GUI is written in PyQt, so a knowledge of the Qt framework can really help!
 
 MPRUN has types for accessing GUI widgets and functions, here is a full list:
 - `mprun.panel_container`: the right QToolBox containing all panels (properties panel, libraries panel, etc.)
-- `mprun.toolbar`: the left QToolBar containing all tool button QActions (select tool, pan tool, etc.)
-- `mprun.edit_toolbar` the top QToolBar containing edit button QActions (align tools, layer tools, etc.)
-- `mprun.menu_bar`: the QMenuBar containing all sub menus (file, tools, etc.)
+- `mprun.left_toolbar`: the left QToolBar containing all tool button QActions (select tool, pan tool, etc.)
+- `mprun.top_toolbar` the top QToolBar containing edit button QActions (align tools, layer tools, etc.)
+- `mprun.menubar`: the QMenuBar containing all sub menus (file, tools, etc.)
 - `mprun.scene`: the main QGraphicsScene containing all items
 - `mprun.view`: the main QGraphicsView encapsulating `mprun.scene`
 
