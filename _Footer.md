@@ -1,1 +1,1 @@
-This is a place for people to solve issues, learn, or get FAQs (Frequently Asked Questions) related to MPRUN. You can also add more pages and documentation to this wiki by cloning it with `https://github.com/ktechhydle/mprun_repo.wiki.git`.
+This is a place for people to solve issues, learn, or get developer advice related to MPRUN. You can also add more pages and documentation to this wiki by cloning it with `https://github.com/ktechhydle/mprun_repo.wiki.git`.
