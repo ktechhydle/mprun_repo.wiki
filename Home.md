@@ -5,4 +5,4 @@
 Welcome to the mprun_repo wiki!
 
 > [!IMPORTANT]
-> The wiki has been moved to our documentation, please see [here](https://sites.google.com/view/mprun-studio/documentation) for documentation.
+> The wiki has been moved to our documentation, please see [here](https://sites.google.com/view/mprun-studio/documentation).
